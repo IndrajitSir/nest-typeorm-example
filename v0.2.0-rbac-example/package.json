@@ -9,8 +9,8 @@
     "build": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@indrajitsir/nest-auth-core": "^0.2.0",
-    "@indrajitsir/nest-auth-sql-adapter": "^0.2.0",
+    "@indrajitsir/nest-auth-core": "file:../../nest-auth/indrajitsir-nest-auth-core-0.2.0.tgz",
+    "@indrajitsir/nest-auth-sql-adapter": "file:../../nest-auth/indrajitsir-nest-auth-sql-adapter-0.2.0.tgz",
     "@nestjs/common": "^11.1.28",
     "@nestjs/core": "^11.1.28",
     "@nestjs/platform-express": "^11.1.28",

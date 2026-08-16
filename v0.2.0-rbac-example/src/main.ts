@@ -7,11 +7,11 @@ import { AppModule } from "./app.module";
 async function bootstrap(): Promise<void> {
   const app = await NestFactory.create(AppModule);
 
-  const port = Number(process.env.PORT ?? 3000);
+  const port = Number(process.env.PORT ?? 3001);
 
   await app.listen(port);
 
-  console.log(`Authorization example listening on http://localhost:${port}`);
+  console.log(`v0.2.0 example listening on http://localhost:${port}`);
 }
 
 void bootstrap();
