@@ -1,0 +1,27 @@
+{
+  "name": "v0.2.0-rbac-example",
+  "version": "0.0.1",
+  "private": true,
+  "description": "v0.2.0 example: role-based authorization (@Authorization(\"ADMIN\", ...)) wired into a NestJS app backed by a real TypeORM sqlite in-memory database",
+  "scripts": {
+    "start": "ts-node src/main.ts",
+    "start:prod": "node dist/main.js",
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@indrajitsir/nest-auth-core": "^0.2.0",
+    "@indrajitsir/nest-auth-sql-adapter": "^0.2.0",
+    "@nestjs/common": "^11.1.28",
+    "@nestjs/core": "^11.1.28",
+    "@nestjs/platform-express": "^11.1.28",
+    "reflect-metadata": "^0.2.2",
+    "sqlite3": "^5.1.7",
+    "typeorm": "^0.3.31"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  }
+}
